@@ -17,7 +17,7 @@ h1 , input , button , span{
 .contact h1{
     font-size: 40px;
     font-weight: bold;
-    color: #079643;
+    color: #0370CB;
     
 }
 .contact form{
@@ -37,7 +37,7 @@ h1 , input , button , span{
     outline: none;
 }
 .contact button{
-    background: linear-gradient(135deg, #079643, #0cb76c);
+    background: linear-gradient(135deg, #0370CB, #5AA9F4);
     color: white;
     border: none;
     font-size: 18px;
@@ -49,7 +49,7 @@ h1 , input , button , span{
     transition: 0.3s;
 }
 .contact button:hover{
-     background: linear-gradient(135deg, #0cb76c , #079643);
+     background: linear-gradient(135deg, #5AA9F4, #0370CB)
 }
 .fError{
     color: red;
