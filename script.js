@@ -18,26 +18,26 @@ function validateForm() {
   let userName = document.forms["myForm"]["fname"].value;
 
   if (userName.length < 5) {
-    formError("userName", "Length of name is too short");
+    formError("userName", "*Length of name is too short");
     returnVal = false;
   }
 
   let userEmail = document.forms["myForm"]["femail"].value;
 
   if (userEmail.length > 25) {
-    formError("userEmail", "Length of email is too long");
+    formError("userEmail", "*Length of email is too long");
     returnVal = false;
   }
 
   let userPhone = document.forms["myForm"]["fphone"].value;
 
   if (userPhone.length != 11) {
-    formError("userPhone", "Phone Number should be 11 digits long");
+    formError("userPhone", "*Phone Number should be 11 digits long");
     returnVal = false;
   }
   let userPassword = document.forms["myForm"]["fpassword"].value;
   if (userPassword.length < 8) {
-    formError("userPassword", "Password should be 8 digits");
+    formError("userPassword", "*Password should be 8 digits");
     returnVal = false;
   }
   return returnVal;
